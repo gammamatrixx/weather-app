@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Weather Forecast</h1>
+            <p>Get current weather conditions for any location</p>
+        </div>
+        
+        <div class="search-form">
+            <form id="weatherForm">
+                <div class="form-group"></div>
+                    <input 
+                        type="text" 
+                        id="cityInput" 
+                        placeholder="Enter city name (e.g., New York, London, Rome, Tokyo)"
+                        required
+                    >
+                    <button type="submit">Get Weather</button>
+                </div>
+                <div class="unit-toggle">
+                    <button type="button" id="celsius-btn" class="active">°C</button>
+                    <button type="button" id="fahrenheit-btn">°F</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather data...</p>
+    </div>
+
+    <div id="error-message" class="error hidden"></div>
+
+    <div id="weather-display" class="weather-display hidden">
+        <div class="current-weather">
+            <div class="location" id="location-name"></div>
+            <div class="temperature" id="temperature"></div>
+            <div class="description" id="weather-description"></div>
+        </div>
+    
+        <div class="weather-details">
+            <div class="detail-item">
+                <div class="detail-label">Feels Like</div>
+                <div class="detail-value" id="feels-like"></div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-label">Humidity</div>
+                <div class="detail-value" id="humidity"></div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-label">Wind Speed</div>
+                <div class="detail-value" id="wind-speed"></div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-label">Visibility</div>
+                <div class="detail-value" id="visibility"></div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-label">UV Index</div>
+                <div class="detail-value" id="uv-index"></div>
+            </div>
+            <div class="detail-item">
+                <div class="detail-label">Pressure</div>
+                <div class="detail-value" id="pressure"></div>
+            </div>
+        </div>
+    
+    </div>
+
+
+
+
+
+    <script src="app.js"></script>
+    <script src="ui.js"></script>
+    <script src="weatherAPI.js"></script>
+    <script src="weatherData.js"></script>
+    
+</body>
+</html>
